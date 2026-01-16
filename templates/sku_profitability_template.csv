@@ -1,0 +1,4 @@
+sku_id,sku_name,selling_price_jpy,cost_price_jpy,international_shipping_jpy,domestic_shipping_jpy,platform_fee_rate,payment_fee_rate,fx_cost_rate,ads_rate,return_reserve_rate,other_cost_jpy,min_profit_threshold_jpy,min_profit_rate_threshold,notes
+SKU001,サンプル商品A,8000,2500,1200,300,0.08,0.02,0.01,0.10,0.05,100,1000,0.15,要差し替え: 手数料率はSBC確定後に更新
+SKU002,サンプル商品B,12000,4000,1500,300,0.08,0.02,0.01,0.10,0.05,150,1000,0.15,要差し替え: 手数料率はSBC確定後に更新
+SKU003,サンプル商品C,6000,1800,1000,300,0.08,0.02,0.01,0.10,0.05,100,1000,0.15,AOV下限ギリギリ・要注意
