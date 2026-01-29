@@ -1,0 +1,59 @@
+{
+  "lineNotifyToken": "YOUR_LINE_NOTIFY_TOKEN_HERE",
+  "spreadsheetId": "YOUR_SPREADSHEET_ID_HERE (optional)",
+  "pointSites": [
+    {
+      "name": "SBI証券（ハピタス）",
+      "url": "https://hapitas.jp/item/detail/itemid/XXXXX",
+      "threshold": 25000,
+      "type": "point",
+      "enabled": true
+    },
+    {
+      "name": "SBI証券（モッピー）",
+      "url": "https://pc.moppy.jp/ad/detail/XXXXX",
+      "threshold": 25000,
+      "type": "point",
+      "enabled": true
+    },
+    {
+      "name": "JCB Biz（ハピタス）",
+      "url": "https://hapitas.jp/item/detail/itemid/XXXXX",
+      "threshold": 45000,
+      "type": "point",
+      "enabled": true
+    },
+    {
+      "name": "楽天カード（モッピー）",
+      "url": "https://pc.moppy.jp/ad/detail/XXXXX",
+      "threshold": 10000,
+      "type": "point",
+      "enabled": false
+    }
+  ],
+  "buybackSites": [
+    {
+      "name": "iPhone 17 Pro 256GB（モバステ）",
+      "url": "https://example.com/buyback/iphone17pro",
+      "basePrice": 180000,
+      "threshold": 5000,
+      "type": "buyback",
+      "enabled": true
+    },
+    {
+      "name": "iPhone 17 Pro Max 512GB（買取王子）",
+      "url": "https://example.com/buyback/iphone17promax",
+      "basePrice": 220000,
+      "threshold": 8000,
+      "type": "buyback",
+      "enabled": false
+    }
+  ],
+  "settings": {
+    "triggerInterval": "hourly",
+    "notifyOnlyOnChange": false,
+    "logToSpreadsheet": true,
+    "retryCount": 3,
+    "requestDelayMs": 1000
+  }
+}
